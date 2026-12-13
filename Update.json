@@ -1,8 +1,9 @@
 {
-  "app_name": "OJANTHA NEXUS",
-  "latest_version": "1.0.0",
-  "version_code": 1,
-  "update_url": "",
-  "update_message": "New update available",
-  "force_update": false
+  "updateEnabled": false,
+  "version": "1.0",
+  "title": "Update Required",
+  "message": "A mandatory update is available.",
+  "telegramChannelUrl": "https://t.me/rsmarketin",
+  "forceJoinTelegram": true,
+  "updatedAt": "2026-12-13T09:14:32Z"
 }
