@@ -1,9 +1,9 @@
 {
-  "updateEnabled": true,
-  "version": "2",
+  "updateEnabled": false,
+  "version": "1",
   "title": "Update Required",
   "message": "A mandatory update is available.",
   "telegramChannelUrl": "https://t.me/rsmarketin",
-  "forceJoinTelegram": true,
-  "updatedAt": "2026-12-23T09:27:43Z"
+  "forceJoinTelegram": false,
+  "updatedAt": "2026-12-23T09:29:40Z"
 }
